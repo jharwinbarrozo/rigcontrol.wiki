@@ -15,7 +15,7 @@ Enable vnc, wifi, localization, memory split
 
     sudo apt install pkg-config libglib2.0-dev libgtk-3-dev libgoocanvas-2.0-dev haveged
 
-    wget https://github.com/jharwinbarrozo/rigcontrol/archive/jharwinbarrozo-patch-1.tar.gz
+    wget https://github.com/jharwinbarrozo/rigcontrol/archive/master.tar.gz
     ls ./ 
     tar -xvf master.tar.gz
     cd ./rigcontrol-master
