@@ -53,7 +53,7 @@ Create a bash script
 
 put this line script. Important for this to work (**Never put -c 60 or the CI-V address in the rigctld**)
 
-    rigctld -m 344 -r /dev/ttyUSB0 -s 19200 -vvvvvvvv
+    rigctld -m 344 -r /dev/ttyUSB0 -s 19200 &
 
 then save control-o
 
@@ -68,8 +68,8 @@ put this line at the LXDE-pi autostart file
     @lxpanel --profile LXDE-pi
     @pcmanfm --desktop --profile LXDE-pi
     @xscreensaver -no-splash
-    @gpredict
     @/home/pi/autorigctld.sh
+    @gpredict
     point-rpi
 
 save control-o
