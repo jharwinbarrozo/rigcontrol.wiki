@@ -53,7 +53,7 @@ Create a bash script
 
 put this line script. Important for this to work (**Never put -c 60 or the CI-V address in the rigctld**)
 
-    rigctld -m 344 -r /dev/ttyUSB0 -s 19200 &
+    rigctld -m 344 -r /dev/ttyUSB0 -s 19200 -t 4532 &
 
 then save control-o
 
